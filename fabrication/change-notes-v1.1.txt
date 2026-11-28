@@ -1,0 +1,14 @@
+v1.1 panel change notes
+=======================
+
+- R3 moved from the bottom layer to the top layer, placed in the free area
+  below the U1 module and above C2.
+- Traces on both ends were re-routed, two signal vias and nearby ground vias
+  were adjusted, and the top/bottom copper pours were rebuilt.
+- All 12 components of the original design are kept; schematic and PCB
+  netlists are in sync.
+- 2026-10-21: native DRC in JLCEDA Pro V3.2.149 reported 0 errors; project
+  database integrity check passed.
+- Full project: BL616 DS5 Dongle_R3_Front.eprj2
+- PCB document: PCB1_R3_Front_verified.epro2 (identical content to PCB1_R3_Front.epro2)
+- The original G:\BL616\BL616 DS5 Dongle.eprj2 was not overwritten.

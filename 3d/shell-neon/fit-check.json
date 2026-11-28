@@ -1,0 +1,115 @@
+{
+  "pcb": {
+    "SW1": [
+      -8.435,
+      -5.535,
+      23.889,
+      28.689,
+      1.5951,
+      3.545
+    ],
+    "U1": [
+      -8.127,
+      7.873,
+      38.25,
+      62.25,
+      1.585,
+      4.205
+    ],
+    "LED1": [
+      -0.7175,
+      0.5325,
+      32.25,
+      34.25,
+      1.595,
+      2.695
+    ],
+    "USB1": [
+      -6.4725,
+      6.2185,
+      2.5155,
+      23.2655,
+      -0.755,
+      3.745
+    ],
+    "PCB": [
+      -10.414,
+      10.287,
+      17.526,
+      62.23,
+      0.0,
+      1.51
+    ]
+  },
+  "parts": {
+    "top": [
+      -15.4,
+      15.4,
+      15.3,
+      65.0,
+      1.69,
+      7.0
+    ],
+    "base": [
+      -15.4,
+      15.4,
+      15.3,
+      65.0,
+      -3.6,
+      2.62
+    ],
+    "pair-button": [
+      -9.835,
+      -4.135,
+      23.439,
+      29.139,
+      3.845,
+      6.85
+    ],
+    "status-lens": [
+      -1.9625,
+      1.7775,
+      31.38,
+      35.12,
+      5.15,
+      7.36
+    ]
+  },
+  "intersections_mm3": {
+    "top / SW1": 0,
+    "top / U1": 0,
+    "top / LED1": 0,
+    "top / USB1": 0,
+    "top / PCB": 0,
+    "base / SW1": 0,
+    "base / U1": 0,
+    "base / LED1": 0,
+    "base / USB1": 0,
+    "base / PCB": 0,
+    "pair-button / SW1": 0,
+    "pair-button / U1": 0,
+    "pair-button / LED1": 0,
+    "pair-button / USB1": 0,
+    "pair-button / PCB": 0,
+    "status-lens / SW1": 0,
+    "status-lens / U1": 0,
+    "status-lens / LED1": 0,
+    "status-lens / USB1": 0,
+    "status-lens / PCB": 0,
+    "top / base": 0,
+    "top / pair-button": 0,
+    "top / status-lens": 0,
+    "base / pair-button": 0,
+    "base / status-lens": 0,
+    "pair-button / status-lens": 0
+  },
+  "usb_exposed_mm": 12.785,
+  "pair_button_center": [
+    -6.985,
+    26.289
+  ],
+  "led_center": [
+    -0.09250000000000003,
+    33.25
+  ]
+}

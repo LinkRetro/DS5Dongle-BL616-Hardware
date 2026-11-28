@@ -1,0 +1,13 @@
+﻿Reference,Quantity,Value,Package,Part,LCSC,Note
+U1,1,Ai-M62-12F,WIRELM-SMD_AI-M62-12F,Ai-M62-12F (BL616 Wi-Fi 6 + BLE 5.3 module),C22365143,Main module; keep antenna area free of copper/metal
+U3,1,AMS1117-3.3S,SOT-89-3,AMS1117-3.3S 3.3V 1A LDO,C347256,3.3V regulator
+USB1,1,USB-212-BCW,USB-A-SMD,"USB-212-BCW USB-A male, mid-mount",C720521,Plugs directly into the PC
+SW1,1,TS-1088-AR02016,SW-SMD_L3.9-W3.0-P4.45,TS-1088-AR02016 tactile switch,C720477,BOOT / controller switch button
+LED1,1,YLED0805R,LED0805-R-RD_RED,YLED0805R red LED 0805,C19171391,"V1 single status LED, GPIO27 active low"
+R1,1,1k,R0805,FRC0805J102TS 1k 5%,C2907295,LED current limiting
+R2,1,10k,R0805,FRC0805J103TS 10k 5%,C2930231,BOOT pull-up
+R3,1,0R,R0402,FRC0402P000TS 0R,C2906877,Moved to top layer in the v1.1 panel
+C1,1,10uF/25V,C0805,FCC0805X106K250FT 10uF 25V X5R,C5137488,Power filtering
+C9,1,10uF/25V,C0805,FCC0805X106K250FT 10uF 25V X5R,C5137488,Power filtering
+C2,1,100nF/50V,C0805,FCC0805B104K500DT 100nF 50V X7R,C5137467,Decoupling
+H1,1,1x6P 2.54mm,HDR-TH_6P-P2.54-V-M,PZ254V-11-06P pin header,C492405,Optional: serial flash/debug only; USB flashing works without it

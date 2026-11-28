@@ -1,0 +1,11 @@
+# Binary files: no line-ending conversion
+*.zip   binary
+*.stl   binary
+*.png   binary
+*.jpg   binary
+*.xlsx  binary
+*.pdf   binary
+*.step  -text
+*.STEP  -text
+*.kicad_pcb -text
+*.kicad_pro -text
