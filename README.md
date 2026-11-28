@@ -82,6 +82,13 @@ V1 and v1.1 share the same firmware (`-v1` build target); no separate firmware i
 
 ## 4. Bill of materials (DIY)
 
+![PCB front and back](images/pcb/pcb-overview.jpg)
+
+*Left: component side (Ai-M62-12F module, LDO, button, passives) — right: solder
+side (V1.1 silkscreen with GND / BOOT / EN / RX / TX / 3.3V pads). Full-size
+photos: [`images/pcb/top.png`](images/pcb/top.png) and
+[`images/pcb/bot.png`](images/pcb/bot.png).*
+
 A ready-to-order list is in [`BOM.csv`](BOM.csv) (UTF-8, with LCSC part numbers).
 
 | Ref | Qty | Part | Package | Order code | LCSC |
