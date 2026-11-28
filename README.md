@@ -1,5 +1,9 @@
 # DS5Dongle-BL616-V1 · Open Hardware
 
+![DS5Dongle-BL616-V1 product photo](images/product-black-white.jpg)
+
+<p align="center"><em>DS5Dongle-BL616-V1 &middot; black / white shells &middot; single status LED</em></p>
+
 DS5Dongle-BL616-V1 is a USB receiver that lets a **PS5 DualSense / DualSense Edge
 controller work wirelessly on a PC** while keeping haptics, adaptive triggers,
 the light bar and the controller's own audio.
@@ -12,10 +16,6 @@ files, 3D shells and printable parts — **everything needed to build one yourse
 > Firmware sources and the web configurator live in a separate repository.
 
 > **V1 only.** V1.2 (RGB LED, 40-component KiCad design, 8 kHz) is not included here.
-
-![DS5Dongle-BL616-V1 product photo](images/product-black-white.jpg)
-
-<p align="center"><em>DS5Dongle-BL616-V1 &middot; black / white shells &middot; single status LED</em></p>
 
 ---
 
