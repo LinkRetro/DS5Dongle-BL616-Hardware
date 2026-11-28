@@ -13,6 +13,10 @@ files, 3D shells and printable parts — **everything needed to build one yourse
 
 > **V1 only.** V1.2 (RGB LED, 40-component KiCad design, 8 kHz) is not included here.
 
+![DS5Dongle-BL616-V1 product photo](images/product-black-white.jpg)
+
+<p align="center"><em>DS5Dongle-BL616-V1 &middot; black / white shells &middot; single status LED</em></p>
+
 ---
 
 ## 1. Version mapping
@@ -69,7 +73,8 @@ V1 and v1.1 share the same firmware (`-v1` build target); no separate firmware i
 └── images/
     ├── product-black-white.jpg        Product photo (black / white)
     ├── diy-kit.png                    Four-step DIY overview
-    ├── neon-circuit-preview.png       Neon shell render
+    ├── DS5Dongle_EN.png               Product render
+    ├── promo-hero.png                 Marketing hero image
     └── pcb/                           PCB front/back photos (white background)
 ```
 
@@ -148,6 +153,8 @@ PETG for white.
 top shell, base, button cap, LED light guide) with CadQuery sources and
 interference-check data. Printing and assembly details are in
 [`3d/shell-neon/README.md`](3d/shell-neon/README.md).
+
+![Neon Circuit shell](3d/shell-neon/neon-circuit-preview.png)
 
 ---
 
