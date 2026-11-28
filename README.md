@@ -5,7 +5,7 @@ controller work wirelessly on a PC** while keeping haptics, adaptive triggers,
 the light bar and the controller's own audio.
 
 This repository contains the complete hardware package for the **V1** board
-(single-colour status LED): schematic, Gerber, bill of materials, production
+(single-colour status LED): Gerber, bill of materials, production
 files, 3D shells and printable parts — **everything needed to build one yourself**.
 
 > **Scope of this repository**: hardware design and manufacturing data only.
@@ -52,7 +52,6 @@ V1 and v1.1 share the same firmware (`-v1` build target); no separate firmware i
 ├── LICENSE-CERN-OHL-P-2.0.txt
 ├── gerber/                   Fabrication Gerber (drills, paste, flying-probe points)
 ├── fabrication/              BOM, pick-and-place map, stencil, Pick&Place, change notes
-├── schematic/                Schematic PDF
 ├── source/                   KiCad project (converted from the EasyEDA Pro project)
 ├── 3d/
 │   ├── DS5Dongle-BL616-V1.STEP        PCB assembly 3D model (with components)
