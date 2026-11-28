@@ -73,6 +73,7 @@ V1 and v1.1 share the same firmware (`-v1` build target); no separate firmware i
 └── images/
     ├── product-black-white.jpg        Product photo (black / white)
     ├── diy-kit.png                    Four-step DIY overview
+    ├── web-firmware-update.png        Web-based firmware update panel
     ├── DS5Dongle_EN.png               Product render
     ├── promo-hero.png                 Marketing hero image
     └── pcb/                           PCB front/back photos (white background)
@@ -191,9 +192,22 @@ interference-check data. Printing and assembly details are in
 This repository contains hardware only; firmware sources and the web configurator
 are in a separate repository.
 
+**Firmware updates run in the browser — no desktop tool required:**
+
+1. Open <https://www.linkretro.com/tools/DS5Dongle/index.html> in Chrome or Edge.
+2. Click **Connect** and pick the receiver.
+3. Go to the **Firmware** tab, choose the target board (**V1 · Single LED**), pick
+   the version and press **Reinstall current version**.
+4. Wait for the transfer to finish, then replug the receiver once.
+
+Pairing and settings are kept across an update; the controller reconnects by itself.
+
+![Web firmware update panel](images/web-firmware-update.png)
+
 - V1 firmware (`-v1` build target): see `firmware/v1/` in the main project repository
 - Web configurator: <https://www.linkretro.com/tools/DS5Dongle/>
 - Firmware tag: `LCT616-DS5 3.18H-oc115-v1` and later
+
 
 ---
 
